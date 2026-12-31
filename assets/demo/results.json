@@ -1,0 +1,90 @@
+{
+  "source": "AI-generated desk sample",
+  "model": "facebook/detr-resnet-50",
+  "revision": "1d5f47bd3bdd2c4bbfa585418ffe6da5028b4c0b",
+  "device": "cpu",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "width": 1536,
+  "height": 1024,
+  "threshold": 0.9,
+  "seconds": 4.5805,
+  "total": 4,
+  "counts": {
+    "cup": 2,
+    "laptop": 1,
+    "mouse": 1
+  },
+  "detections": [
+    {
+      "label": "laptop",
+      "score": 0.9996190071105957,
+      "x1": 21,
+      "y1": 100,
+      "x2": 867,
+      "y2": 864
+    },
+    {
+      "label": "mouse",
+      "score": 0.9992098808288574,
+      "x1": 969,
+      "y1": 656,
+      "x2": 1205,
+      "y2": 865
+    },
+    {
+      "label": "cup",
+      "score": 0.9984270334243774,
+      "x1": 1219,
+      "y1": 376,
+      "x2": 1503,
+      "y2": 663
+    },
+    {
+      "label": "cup",
+      "score": 0.9975511431694031,
+      "x1": 918,
+      "y1": 341,
+      "x2": 1173,
+      "y2": 608
+    }
+  ],
+  "comparison": {
+    "30%": {
+      "total": 6,
+      "counts": {
+        "cup": 2,
+        "dining table": 1,
+        "keyboard": 1,
+        "laptop": 1,
+        "mouse": 1
+      }
+    },
+    "50%": {
+      "total": 5,
+      "counts": {
+        "cup": 2,
+        "dining table": 1,
+        "laptop": 1,
+        "mouse": 1
+      }
+    },
+    "70%": {
+      "total": 5,
+      "counts": {
+        "cup": 2,
+        "dining table": 1,
+        "laptop": 1,
+        "mouse": 1
+      }
+    },
+    "90%": {
+      "total": 4,
+      "counts": {
+        "cup": 2,
+        "laptop": 1,
+        "mouse": 1
+      }
+    }
+  }
+}
