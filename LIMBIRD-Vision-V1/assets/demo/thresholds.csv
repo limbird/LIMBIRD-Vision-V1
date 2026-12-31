@@ -1,0 +1,5 @@
+threshold,total,counts_by_label
+30%,6,"{""cup"": 2, ""dining table"": 1, ""keyboard"": 1, ""laptop"": 1, ""mouse"": 1}"
+50%,5,"{""cup"": 2, ""dining table"": 1, ""laptop"": 1, ""mouse"": 1}"
+70%,5,"{""cup"": 2, ""dining table"": 1, ""laptop"": 1, ""mouse"": 1}"
+90%,4,"{""cup"": 2, ""laptop"": 1, ""mouse"": 1}"
